@@ -29,3 +29,13 @@ E-mail addresses and phone numbers: the public contacts of public positions.
 
 561 files that are not text: the PDF exhibits, a database, saved e-mail. Each of those needs its
 own reading before it can come out; they will be added one by one.
+
+## Where the read exhibits went
+
+The records that were already public at a court or a county now live in
+[defendDetroit/publicRecord](https://github.com/defendDetroit/publicRecord), under
+`evidence/bluegate-tenancy/`: register of deeds, property records, PACER dockets, and the
+charter contract.
+
+Still sealed, in the private case file: identity documents, financial records, school and
+education records, service packets, family material, the database, and the unredacted text.
